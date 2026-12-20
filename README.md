@@ -1,46 +1,55 @@
-## 👋 Hi there, I’m Paul.
+# Paul Breburda
 
-AI BSc student @ JKU Linz. I build programs, study ML + algorithms/complexity, and I’m into practical projects (sometimes with a security/devtools angle).
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paul-b-at/paul-b-at/master/art/crane-dark.svg">
+  <img src="https://raw.githubusercontent.com/paul-b-at/paul-b-at/master/art/crane-light.svg" alt="" width="220">
+</picture>
+</p>
 
----
+I study AI at JKU Linz and work there as a teaching assistant, based in Vienna. Before that I did backend and automation work. These days I mostly build small tools that save me time, plus the odd thing with a security angle.
 
-## 📂 Programs & other
+**[paulbreburda.at](https://www.paulbreburda.at)** has everything in more detail.
 
-![Programs](https://img.shields.io/badge/Programs-0B0F19?style=for-the-badge&logo=codefactor&logoColor=white)
-![Algorithms](https://img.shields.io/badge/Algorithms-0B0F19?style=for-the-badge&logo=thealgorithms&logoColor=white)
-![Machine%20Learning](https://img.shields.io/badge/Machine%20Learning-0B0F19?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Data](https://img.shields.io/badge/Data-0B0F19?style=for-the-badge&logo=databricks&logoColor=white)
+<!-- stats:start -->
+```text
+studying   BSc AI, JKU Linz
+teaching   Teaching assistant
+based in   Vienna
+before     Backend and automation
+projects   6 public
+commits    173 in 12 months
+last push  2026-12-18
+```
+<!-- stats:end -->
 
-![Markdown](https://img.shields.io/badge/Markdown-0B0F19?style=for-the-badge&logo=markdown&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-0B0F19?style=for-the-badge&logo=latex&logoColor=white)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paul-b-at/paul-b-at/master/art/koi-dark.svg">
+  <img src="https://raw.githubusercontent.com/paul-b-at/paul-b-at/master/art/koi-light.svg" alt="" width="140">
+</picture>
+</p>
 
----
+#### Selected work
 
-## 🧩 ML / Data
+- **[BaseLine](https://github.com/paul-b-at/BaseLine)**: scans a repo you own with four fixed rules, writes a failing test and a patch, and opens a pull request only after the checks pass. [Live demo&nbsp;→](https://baseline.paulbreburda.at)
+- **[Wiener-Kramperl](https://www.wiener-kramperl.at)**: website for a family-friendly Krampusverein in Vienna.
+- **[formless](https://github.com/paul-b-at/formless)**: reads uploaded documents and fills in a notary booking for you. [Live&nbsp;→](https://formless-jade.vercel.app)
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0B0F19?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-0B0F19?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0B0F19?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-0B0F19?style=for-the-badge&logoColor=white)
+#### Tools I use every week
 
----
+- **[lecture-rip](https://github.com/paul-b-at/lecture-rip)**: finds JKU lecture recordings in Moodle, transcribes them and writes notes to Notion.
+- **[jku-notion-sync](https://github.com/paul-b-at/jku-notion-sync)**: pulls assignment deadlines and exams into Notion.
+- **[paperscope](https://github.com/paul-b-at/paperscope)**: scores new arXiv papers against my topics and sends me at most three.
+- **[cloudtidy](https://github.com/paul-b-at/cloudtidy)**: tidies iCloud Drive with on-device models. Nothing moves unless you pass `--apply`.
 
-## 🛠️ Tools
+#### Stack
 
-![Git](https://img.shields.io/badge/Git-0B0F19?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0B0F19?style=for-the-badge&logo=linux&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0B0F19?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+Mostly TypeScript on Node and Next.js, deployed on Vercel. Python for ML coursework, some PHP. LLM APIs where they actually help.
 
----
-
-## 🎯 Current focus
-
-- Algorithms & Data Structures + Complexity (recurrences, Master theorem, classic DS)
-- ML foundations + hands-on modeling (KNN, Naive Bayes, regularization, transfer learning concepts)
-- Data exploration (incl. audio features like spectrograms/MFCCs, evaluation + bias/ethics awareness)
-
----
-
-## 📈 GitHub stats
-
-![Profile Views](https://komarev.com/ghpvc/?username=paul-b-at&style=for-the-badge&color=0B0F19)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paul-b-at/paul-b-at/master/art/hummingbirds-dark.svg">
+  <img src="https://raw.githubusercontent.com/paul-b-at/paul-b-at/master/art/hummingbirds-light.svg" alt="" width="400">
+</picture>
+</p>
