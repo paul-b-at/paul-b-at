@@ -32,9 +32,9 @@ last push  2026-12-18
 
 #### Selected work
 
-- **[BaseLine](https://github.com/paul-b-at/BaseLine)**: scans a repo you own with four fixed rules, writes a failing test and a patch, and opens a pull request only after the checks pass. [Live demo&nbsp;→](https://baseline.paulbreburda.at)
+- **[BaseLine](https://github.com/paul-b-at/BaseLine)**: scans a repo you own with four fixed rules, writes a failing test and a patch, and opens a pull request only after the checks pass. [Live demo](https://baseline.paulbreburda.at)
 - **[Wiener-Kramperl](https://www.wiener-kramperl.at)**: website for a family-friendly Krampusverein in Vienna.
-- **[formless](https://github.com/paul-b-at/formless)**: reads uploaded documents and fills in a notary booking for you. [Live&nbsp;→](https://formless-jade.vercel.app)
+- **[formless](https://github.com/paul-b-at/formless)**: reads uploaded documents and fills in a notary booking for you. [Live](https://formless-jade.vercel.app)
 
 #### Tools I use every week
 
