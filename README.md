@@ -33,7 +33,7 @@ last push  2026-12-18
 #### Selected work
 
 - **[BaseLine](https://github.com/paul-b-at/BaseLine)**: scans a repo you own with four fixed rules, writes a failing test and a patch, and opens a pull request only after the checks pass. [Live demo](https://baseline.paulbreburda.at)
-- **[Wiener-Kramperl](https://www.wiener-kramperl.at)**: website for a family-friendly Krampusverein in Vienna.
+- **[cloudtidy](https://github.com/paul-b-at/cloudtidy)**: sorts the documents in your iCloud Drive inbox on the Mac, keywords first, then Apple's on-device model. Nothing moves until you say so. [Live](https://cloudtidy.paulbreburda.at)
 - **[formless](https://github.com/paul-b-at/formless)**: reads uploaded documents and fills in a notary booking for you. [Live](https://formless-jade.vercel.app)
 
 #### Tools I use every week
@@ -41,7 +41,6 @@ last push  2026-12-18
 - **[lecture-rip](https://github.com/paul-b-at/lecture-rip)**: finds JKU lecture recordings in Moodle, transcribes them and writes notes to Notion.
 - **[jku-notion-sync](https://github.com/paul-b-at/jku-notion-sync)**: pulls assignment deadlines and exams into Notion.
 - **[paperscope](https://github.com/paul-b-at/paperscope)**: scores new arXiv papers against my topics and sends me at most three.
-- **[cloudtidy](https://github.com/paul-b-at/cloudtidy)**: sorts the documents in my iCloud Drive inbox on the Mac, keywords first, then Apple's on-device model. Nothing moves until you say so. [Live](https://cloudtidy.paulbreburda.at)
 
 #### Stack
 
