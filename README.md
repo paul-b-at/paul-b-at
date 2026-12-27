@@ -41,7 +41,7 @@ last push  2026-12-18
 - **[lecture-rip](https://github.com/paul-b-at/lecture-rip)**: finds JKU lecture recordings in Moodle, transcribes them and writes notes to Notion.
 - **[jku-notion-sync](https://github.com/paul-b-at/jku-notion-sync)**: pulls assignment deadlines and exams into Notion.
 - **[paperscope](https://github.com/paul-b-at/paperscope)**: scores new arXiv papers against my topics and sends me at most three.
-- **[cloudtidy](https://github.com/paul-b-at/cloudtidy)**: tidies iCloud Drive with on-device models. Nothing moves unless you pass `--apply`.
+- **[cloudtidy](https://github.com/paul-b-at/cloudtidy)**: sorts the documents in my iCloud Drive inbox on the Mac, keywords first, then Apple's on-device model. Nothing moves until I say so. [Live](https://cloudtidy.paulbreburda.at)
 
 #### Stack
 
